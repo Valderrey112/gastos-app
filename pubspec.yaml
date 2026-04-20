@@ -1,0 +1,27 @@
+name: gastos_app
+description: App local de gestión financiera personal con captura automática de notificaciones Sabadell
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  intl: ^0.19.0
+  fl_chart: ^0.68.0
+  shared_preferences: ^2.2.3
+  flutter_local_notifications: ^17.2.2
+  notification_listener_service: ^0.3.4
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
